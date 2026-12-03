@@ -2,7 +2,7 @@
 
 <a href="https://www.battomic.com"><img src="assets/hero.svg" width="100%" alt="Bernardo Cordeiro Motta, desenvolvedor back-end e analista de dados"></a>
 
-<a href="https://www.battomic.com"><img src="assets/botao-portfolio.svg" width="20%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/b-attomic"><img src="assets/botao-linkedin.svg" width="20%" alt="LinkedIn"></a><a href="mailto:bernardocordeiromotta@gmail.com"><img src="assets/botao-email.svg" width="20%" alt="E-mail"></a><a href="https://wa.me/5531933008486"><img src="assets/botao-whatsapp.svg" width="20%" alt="WhatsApp"></a><a href="https://www.battomic.com/assets/cv/Bernardo_C_Motta_Curriculo.pdf"><img src="assets/botao-curriculo.svg" width="20%" alt="Currículo"></a>
+<a href="https://www.battomic.com"><img src="assets/botao-portfolio.svg" width="20%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/b-attomic"><img src="assets/botao-linkedin.svg" width="20%" alt="LinkedIn"></a><a href="mailto:bernardocordeiromotta@gmail.com"><img src="assets/botao-email.svg" width="20%" alt="E-mail"></a><a href="https://wa.me/5531984229488"><img src="assets/botao-whatsapp.svg" width="20%" alt="WhatsApp"></a><a href="https://www.battomic.com/assets/cv/Bernardo_C_Motta_Curriculo.pdf"><img src="assets/botao-curriculo.svg" width="20%" alt="Currículo"></a>
 
 <img src="assets/formacao.svg" width="100%" alt="Formação: Análise e Desenvolvimento de Sistemas pela UniViçosa, Licenciatura em Matemática pela FAVENI e Bacharelado em Matemática pela UFV, incompleto">
 
