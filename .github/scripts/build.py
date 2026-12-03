@@ -44,6 +44,13 @@ if os.environ.get("INCLUDE_PRIVATE") == "1":
     data = {"prs": p["pullRequests"]["totalCount"], "merged": p["merged"]["totalCount"],
             "contributed": p["repositoriesContributedTo"]["totalCount"], "repos": p["repositories"]["totalCount"],
             "languages": [[n, round(100 * s / whole, 1), c] for n, (s, c) in sorted(langs.items(), key=lambda kv: -kv[1][0])]}
+    # O token somente leitura não enxerga organizações: esses totais só crescem, nunca regridem
+    # abaixo do último valor salvo (medido com acesso completo).
+    if os.path.exists(CACHE):
+        with open(CACHE, encoding="utf-8") as f:
+            last = json.load(f)
+        for key in ("prs", "merged", "contributed"):
+            data[key] = max(data[key], last[key])
     os.makedirs("assets", exist_ok=True)
     with open(CACHE, "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
